@@ -1,16 +1,32 @@
-## Hi there 👋
+# Yo, I'm SamBenson923 ✨
 
-<!--
-**SamBenson923/SamBenson923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Always learning something new
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Learning by breaking. Writing from Medellin, Colombia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Random fact
+
+- ⚡ My editor config is older than some of my repos.
+
+## Tech I use
+
+- `TypeScript & React`
+- `JavaScript`
+- `C`
+- `R`
+- `C#`
+- `Julia`
+
+## Languages
+
+- Speaks Latvian
+
+## These days
+
+- 📚 Learning Elixir and Bash
+- 🔨 Building a local-first app
+
+## Off-screen
+
+- Loves writing
+- A firm believer in good documentation
